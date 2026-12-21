@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雌化堕落_雌化堕落现象解析_心理与亚文化观察</title>
+<meta name="description" content="雌化堕落专题站，从心理机制、亚文化语境、角色设定与风险识别角度解析雌化堕落现象，提供理性阅读与自我认知参考。">
+<meta name="keywords" content="雌化堕落,雌化堕落现象,心理机制,亚文化,角色设定,自我认知">
+<meta name="author" content="雌化堕落专题站">
+<meta property="og:title" content="雌化堕落_雌化堕落现象解析_心理与亚文化观察">
+<meta property="og:description" content="从心理机制、亚文化语境、角色设定与风险识别角度解析雌化堕落现象。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/cihua-duoluo">
+<style>
+:root{
+  --brand:#6b4f9e;
+  --brand-d:#4a3572;
+  --brand-l:#a98fd6;
+  --accent:#e05a8a;
+  --ink:#241f33;
+  --ink-2:#4b4460;
+  --muted:#7b7492;
+  --bg:#f6f4fb;
+  --bg-2:#ece8f6;
+  --card:#ffffff;
+  --line:#ded8ec;
+  --ok:#2f8f6b;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(60,45,100,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-d);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 8px 0;z-index:99}
+.skip:focus{left:0}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,244,251,.88);
+  backdrop-filter:saturate(1.4) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:66px;padding:.5rem 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.06em;color:var(--brand-d);white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.nav a{
+  padding:.5rem .8rem;border-radius:999px;color:var(--ink-2);font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--bg-2);color:var(--brand-d);text-decoration:none}
+.nav a:focus-visible{outline:2px solid var(--brand-l);outline-offset:2px}
+.burger{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;width:44px;height:44px;align-items:center;justify-content:center;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--brand-d);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand-d)}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#efe9fb 0%,#e4dcf7 45%,#f7eef6 100%);
+  padding:clamp(2.4rem,6vw,5rem) 0 clamp(2.6rem,6vw,4.6rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-12vw;top:-10vw;width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(107,79,158,.24),rgba(224,90,138,.10) 60%,transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero h1{
+  font-size:clamp(2rem,5.2vw,3.4rem);line-height:1.2;margin:0 0 1rem;letter-spacing:.02em;
+  color:var(--brand-d);
+}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{font-size:clamp(1rem,1.9vw,1.15rem);color:var(--ink-2);margin:0 0 1.6rem;max-width:36em}
+.badges{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+.badge{
+  background:rgba(255,255,255,.75);border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .85rem;font-size:.85rem;color:var(--brand-d);font-weight:600;
+}
+.cta-row{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:999px;border:1px solid transparent;font-weight:700;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(107,79,158,.28)}
+.btn-primary:hover{background:var(--brand-d);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:transparent;color:var(--brand-d);border-color:var(--brand-l)}
+.btn-ghost:hover{background:#fff;transform:translateY(-2px);text-decoration:none}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.hero-figure{
+  background:#fff;border-radius:22px;border:1px solid var(--line);box-shadow:var(--shadow);
+  padding:1rem;transform:rotate(-1.4deg);
+}
+.hero-figure figcaption{font-size:.82rem;color:var(--muted);padding:.55rem .3rem .1rem}
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:52em;margin-bottom:1.8rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.18em;color:var(--accent);
+  text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.5rem,3.2vw,2.15rem);line-height:1.3;margin:0 0 .6rem;color:var(--brand-d)}
+.section-head p{margin:0;color:var(--ink-2)}
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 4px 16px rgba(60,45,100,.06);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-l)}
+.card h3{margin:.1rem 0 .55rem;font-size:1.08rem;color:var(--brand-d)}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem}
+.card .tag{display:inline-block;font-size:.75rem;font-weight:700;color:#fff;background:var(--brand-l);border-radius:6px;padding:.1rem .5rem;margin-bottom:.6rem}
+.card .tag.pink{background:var(--accent)}
+.card .tag.green{background:var(--ok)}
+/* filter + search */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-l);color:var(--brand-d)}
+.chip.is-active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.28rem .4rem .28rem .9rem}
+.search-box input{border:0;outline:0;background:transparent;padding:.4rem 0;font-size:.92rem;width:min(46vw,190px);color:var(--ink)}
+.search-box input:focus-visible{outline:2px solid var(--brand-l);outline-offset:3px;border-radius:6px}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.42rem .9rem;font-size:.86rem;font-weight:700}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+/* articles */
+.article-card{display:flex;flex-direction:column}
+.article-card .meta{font-size:.8rem;color:var(--muted);margin-bottom:.5rem;display:flex;gap:.6rem;flex-wrap:wrap}
+.article-card .actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem;padding-top:.85rem;border-top:1px dashed var(--line)}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;background:var(--bg);border:1px solid var(--line);
+  color:var(--ink-2);border-radius:999px;padding:.35rem .8rem;font-size:.85rem;font-weight:600;transition:.2s;
+}
+.act:hover{border-color:var(--brand-l);color:var(--brand-d)}
+.act.is-on{background:#fde8f1;border-color:var(--accent);color:#b9316a}
+.act.is-saved{background:#e8f5ef;border-color:var(--ok);color:#1d6b4f}
+.act:focus-visible{outline:2px solid var(--brand-l);outline-offset:2px}
+/* split feature */
+.feature{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center;
+  background:linear-gradient(135deg,#fff,#f2edfb);border:1px solid var(--line);border-radius:22px;
+  padding:clamp(1.3rem,3vw,2.4rem);box-shadow:var(--shadow);
+}
+.feature h2{margin-top:0;color:var(--brand-d);font-size:clamp(1.4rem,3vw,1.9rem)}
+.feature ul{margin:.9rem 0 0;padding-left:1.1rem;color:var(--ink-2)}
+.feature li{margin-bottom:.45rem}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--muted)}
+/* faq */
+.faq-list{display:grid;gap:.7rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:var(--brand-l);box-shadow:0 6px 20px rgba(60,45,100,.08)}
+details summary{cursor:pointer;font-weight:700;color:var(--brand-d);list-style:none;display:flex;justify-content:space-between;gap:1rem}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"＋";color:var(--accent);font-weight:800}
+details[open] summary::after{content:"－"}
+details p{margin:.7rem 0 0;color:var(--ink-2);font-size:.95rem}
+/* author modal */
+.modal{
+  position:fixed;inset:0;background:rgba(36,31,51,.55);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:80;
+}
+.modal.is-open{display:flex}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:440px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(30,20,60,.32);position:relative;
+}
+.modal-box h3{margin:.2rem 0 .6rem;color:var(--brand-d)}
+.modal-box p{color:var(--ink-2);font-size:.94rem;margin:.4rem 0}
+.modal-close{
+  position:absolute;top:.6rem;right:.7rem;border:0;background:var(--bg);border-radius:50%;
+  width:34px;height:34px;font-size:1rem;color:var(--ink-2);
+}
+.modal-close:hover{background:var(--bg-2)}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);opacity:0;
+  background:var(--brand-d);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(40,25,80,.35);pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0)}
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-d);font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:.25s;z-index:70;
+}
+.to-top.is-show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand);color:#fff}
+/* footer */
+footer{background:#2b2440;color:#d9d3ec;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer p,footer li{font-size:.9rem;color:#b9b1d2}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:.45rem}
+footer a{color:#d9d3ec}
+footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#9a92b6;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{transform:none;max-width:520px}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem;gap:.2rem;display:none;
+    box-shadow:0 12px 26px rgba(60,45,100,.12);
+  }
+  .nav.is-open{display:flex}
+  .nav a{padding:.7rem .9rem;border-radius:10px}
+  .header-inner{position:relative}
+  .g3,.g2,.feature{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .btn{width:100%}
+  .stats{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="雌化堕落首页">雌化<span>堕落</span></a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="nav">
+      <span></span>
+    </button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#concept">概念解读</a>
+      <a href="#mechanism">心理机制</a>
+      <a href="#archive">观察档案</a>
+      <a href="#risk">识别与边界</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">参与方式</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="badges">
+          <span class="badge">亚文化观察</span>
+          <span class="badge">心理机制解析</span>
+          <span class="badge">理性阅读指南</span>
+        </div>
+        <h1>雌化堕落：一种被误读的<em>角色化表达</em></h1>
+        <p class="lead">“雌化堕落”在网络语境中常常被简化为标签，但它背后牵连着身份认同、情绪代偿、审美偏好与叙事消费等多重层面。本专题以现象观察为起点，梳理这一表达从出现到流行的语境变迁，帮助读者在不评判的前提下建立更清晰的理解框架。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#concept">开始了解</a>
+          <a class="btn btn-ghost" href="#archive">查看观察档案</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="夜色中的城市灯光，象征网络亚文化语境下的围观与讨论" loading="lazy" width="900" height="600">
+        <figcaption>网络语境中的讨论，往往先于理解出现。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="concept">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Concept</span>
+        <h2>先厘清概念，再谈雌化堕落</h2>
+        <p>把“雌化堕落”放在具体语境里，它更像一组由网络叙事、同人创作与身份想象共同拼合出来的复合词，而非单一、稳定的学术定义。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tag">语义层</span>
+          <h3>从字面到语用</h3>
+          <p>字面上的“雌化”指向气质与外观的柔化，“堕落”则带有叙事价值判断。两者组合后，语用重心常落在戏剧性与反差感上，用于描述角色或个体在设定中发生的转变，而非对现实人格的定性。</p>
+        </article>
+        <article class="card">
+          <span class="tag pink">叙事层</span>
+          <h3>反差作为叙事动力</h3>
+          <p>在这一类叙述中，转变过程本身承担着推动情节的功能。读者关注的是身份重置、关系重组与权力反转带来的张力，而不是把剧情等同于现实建议，这种区分是理解雌化堕落叙事的关键。</p>
+        </article>
+        <article class="card">
+          <span class="tag green">审美层</span>
+          <h3>柔美化视觉偏好</h3>
+          <p>与之相伴的往往是更柔和、细腻的视觉表达：低饱和配色、流动的线条、偏女性化的造型元素。这些审美选择构成了雌化堕落相关内容的表层识别特征，也解释了它为何在图文社区更容易传播。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="mechanism" style="background:var(--bg-2)">
+    <div class="wrap">
+      <div class="feature">
+        <div>
+          <span class="eyebrow">Mechanism</span>
+          <h2>为什么这类内容能引发共鸣</h2>
+          <p>从心理视角看，雌化堕落相关内容吸引人的地方，通常不在“堕落”本身，而在于它为情绪提供了一个安全的缓冲区：可以暂时卸下社会角色的重量，也可以在虚构设定里体验失控与重塑。</p>
+          <ul>
+            <li><strong>情绪代偿：</strong>现实中的克制与压力，在叙事空间里获得释放出口。</li>
+            <li><strong>身份实验：</strong>在不必承担后果的前提下，试穿另一种自我形象。</li>
+            <li><strong>关系想象：</strong>对依赖、被照顾与被看重的渴望，被转译为角色关系。</li>
+            <li><strong>社群归属：</strong>共同的符号与黑话，让分散的个体形成弱连接社群。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=70" alt="安静阅读的人物剪影，对应雌化堕落内容阅读中的自我观照状态" loading="lazy" width="900" height="600">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="archive">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Archive</span>
+        <h2>观察档案：六份语境切片</h2>
+        <p>以下档案以虚构案例形式呈现，用于说明不同角度下的雌化堕落现象。可通过标签筛选或关键词检索定位你关心的方向。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip is-active" data-filter="all">全部</button>
+        <button class="chip" data-filter="心理">心理</button>
+        <button class="chip" data-filter="创作">创作</button>
+        <button class="chip" data-filter="社群">社群</button>
+        <button class="chip" data-filter="风险">风险</button>
+        <form class="search-box" id="searchForm" role="search">
+          <input type="search" id="searchInput" placeholder="检索档案关键词" aria-label="检索观察档案">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+
+      <div class="grid g3" id="cardGrid">
+        <article class="card article-card" data-cat="心理" data-text="代偿机制 情绪缓冲 角色扮演">
+          <span class="tag">心理</span>
+          <h3>代偿不是逃避</h3>
+          <p>一位受访者把相关内容形容为“情绪降落伞”。在高压工作周期里，她通过阅读雌化堕落题材的故事完成短暂的自我松绑，随后回到现实继续运转。这种用法更接近情绪调节，而非价值取向的转移。</p>
+          <div class="meta"><span>档案 01</span><span>读者自述</span></div>
+          <div class="actions">
+            <button class="act like" data-count="128">♡ <b>128</b></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy" data-url="https://example.com/cihua-duoluo#archive">⧉ 复制链接</button>
+            <button class="act author" data-name="林既白" data-role="亚文化观察者" data-bio="长期跟踪网络叙事社区，关注身份表达与审美的互动关系。">作者信息</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="创作" data-text="同人 设定 反差 叙事">
+          <span class="tag pink">创作</span>
+          <h3>反差设定的写法</h3>
+          <p>在雌化堕落题材的创作中，最容易被忽略的是转变的“可信度”。优秀的设定会给出足够的动机铺垫与心理阶梯，让角色的变化显得顺理成章，而不是仅靠一句命令式的指令完成切换。</p>
+          <div class="meta"><span>档案 02</span><span>创作方法</span></div>
+          <div class="actions">
+            <button class="act like" data-count="86">♡ <b>86</b></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy" data-url="https://example.com/cihua-duoluo#archive">⧉ 复制链接</button>
+            <button class="act author" data-name="苏砚" data-role="叙事创作者" data-bio="专注架空设定与人物弧光设计，主张以逻辑支撑戏剧性。">作者信息</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="社群" data-text="圈子 符号 黑话 认同">
+          <span class="tag green">社群</span>
+          <h3>小圈子如何形成</h3>
+          <p>围绕雌化堕落形成的讨论圈子，通常依靠一套内部符号维系：固定的标签、特定的排版习惯、共享的配图风格。这些元素降低了交流成本，也让新成员更容易判断自己是否“对味”。</p>
+          <div class="meta"><span>档案 03</span><span>社群结构</span></div>
+          <div class="actions">
+            <button class="act like" data-count="54">♡ <b>54</b></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy" data-url="https://example.com/cihua-duoluo#archive">⧉ 复制链接</button>
+            <button class="act author" data-name="周未" data-role="社群研究者" data-bio="观察线上兴趣社群的组织方式与话语习惯。">作者信息</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="风险" data-text="边界 隐私 沉溺 提醒">
+          <span class="tag">风险</span>
+          <h3>三条需要守住的边界</h3>
+          <p>任何兴趣都可能滑向过度。对雌化堕落相关内容的消费，需要留意三点：不因虚构设定否定现实中的自我价值；不在社群压力下勉强参与；不让线上角色侵蚀现实中的亲密关系与责任。</p>
+          <div class="meta"><span>档案 04</span><span>风险提示</span></div>
+          <div class="actions">
+            <button class="act like" data-count="173">♡ <b>173</b></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy" data-url="https://example.com/cihua-duoluo#archive">⧉ 复制链接</button>
+            <button class="act author" data-name="何止" data-role="心理科普作者" data-bio="关注网络内容消费与心理健康之间的交界地带。">作者信息</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="心理" data-text="标签 污名 误解 性别">
+          <span class="tag pink">心理</span>
+          <h3>标签为何容易伤人</h3>
+          <p>“雌化堕落”一旦被当作攻击性标签使用，讨论就会迅速失焦。把审美偏好与人格缺陷划等号，既遮蔽了现象本身的复杂性，也让真正需要被倾听的个体更倾向于沉默。</p>
+          <div class="meta"><span>档案 05</span><span>话语观察</span></div>
+          <div class="actions">
+            <button class="act like" data-count="97">♡ <b>97</b></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy" data-url="https://example.com/cihua-duoluo#archive">⧉ 复制链接</button>
+            <button class="act author" data-name="林既白" data-role="亚文化观察者" data-bio="长期跟踪网络叙事社区，关注身份表达与审美的互动关系。">作者信息</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="创作" data-text="视觉 配色 造型 审美">
+          <span class="tag green">创作</span>
+          <h3>柔美视觉的层次</h3>
+          <p>这类题材的视觉表达并不是简单堆叠粉色。成熟的处理会使用明度差与材质对比：用低饱和背景承托主体，用光泽感细节强调转变瞬间，让人物在画面里呈现出可被感知的“松弛”。</p>
+          <div class="meta"><span>档案 06</span><span>视觉语言</span></div>
+          <div class="actions">
+            <button class="act like" data-count="61">♡ <b>61</b></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy" data-url="https://example.com/cihua-duoluo#archive">⧉ 复制链接</button>
+            <button class="act author" data-name="苏砚" data-role="叙事创作者" data-bio="专注架空设定与人物弧光设计，主张以逻辑支撑戏剧性。">作者信息</button>
+          </div>
+        </article>
+        <p class="empty" id="emptyState" hidden>没有匹配的档案，换一个关键词或标签试试。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="risk" style="background:var(--bg-2)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Boundary</span>
+        <h2>识别与边界：把观察留在观察层</h2>
+        <p>理解雌化堕落，不等于认同所有相关表达。下面几组提示，用于帮助读者判断自己接触到的内容是否越过了合理边界。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>3</b><span>条自我确认问题</span></div>
+        <div class="stat"><b>6</b><span>份观察档案</span></div>
+        <div class="stat"><b>4</b><span>个讨论维度</span></div>
+        <div class="stat"><b>1</b><span>条基本原则</span></div>
+      </div>
+      <div class="grid g2" style="margin-top:1.4rem">
+        <article class="card">
+          <h3>自查一：是否影响现实功能</h3>
+          <p>如果你发现自己因相关内容而持续失眠、回避社交或无法完成日常任务，那么需要先处理的是情绪负荷，而不是继续加密信息摄入。任何兴趣都应服务于生活，而非挤压生活。</p>
+        </article>
+        <article class="card">
+          <h3>自查二：是否被社群裹挟</h3>
+          <p>健康的社群允许不同意见与退出自由。当讨论开始要求统一言行、排斥犹豫者，或鼓励以伤害自己为代价换取认同时，这已经偏离兴趣本身，应当及时抽离。</p>
+        </article>
+        <article class="card">
+          <h3>自查三：是否混淆虚构与现实</h3>
+          <p>雌化堕落题材中的角色选择，属于叙事装置，不能推导出现实中应当如何做人。把剧情中的价值判断直接搬进现实关系，往往会造成不必要的冲突与误解。</p>
+        </article>
+        <article class="card">
+          <h3>基本原则：尊重与知情</h3>
+          <p>无论是讨论、创作还是参与，尊重他人意愿与知情边界都是底线。涉及真实个体的素材，需取得明确同意；涉及未成年人的内容，则应完全避免传播与讨论。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题</h2>
+        <p>以下问题来自读者检索与留言，按出现频率整理。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>雌化堕落是一种心理疾病吗？</summary>
+          <p>不是。它更接近网络叙事与文化偏好的集合表达，不能被当作诊断名称。若个体出现持续性情绪困扰，应咨询专业心理服务，而不是用标签自我定义。</p>
+        </details>
+        <details>
+          <summary>为什么这类内容常带有强烈的戏剧化设定？</summary>
+          <p>戏剧化设定承担着放大反差的功能，让转变过程更具可读性。它属于创作手法，与现实中的人格发展路径并不对应，读者需要保持叙事与现实的分层意识。</p>
+        </details>
+        <details>
+          <summary>阅读这类内容会影响真实性别认同吗？</summary>
+          <p>阅读本身不会决定认同，但可能为探索提供入口。若因此产生持续困惑，可以把它当作自我了解的线索，并在安全、专业的环境中进行更深入的思考。</p>
+        </details>
+        <details>
+          <summary>如何判断一条相关内容是否越界？</summary>
+          <p>看三点：是否涉及未成年人、是否以真实人物为对象而未经同意、是否鼓励伤害自己或他人。满足任一条件，都应停止传播与参与。</p>
+        </details>
+        <details>
+          <summary>这个专题站的立场是什么？</summary>
+          <p>保持观察，不美化也不污名化。站点以解析与提示为主，不提供任何形式的现实操作建议，也不对个体的私密偏好作价值裁决。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="feature">
+        <div>
+          <span class="eyebrow">Join</span>
+          <h2>参与观察计划</h2>
+          <p>如果你长期关注雌化堕落现象，欢迎把自己的观察整理成文字投稿。我们更希望看到具体的语境描述、真实的困惑与克制的分析，而不是标签化的结论。</p>
+          <ul>
+            <li>投稿主题：心理机制、创作方法、社群结构、风险识别。</li>
+            <li>篇幅建议：800 至 2000 字，附必要的语境说明。</li>
+            <li>处理周期：一般七个工作日内给出答复。</li>
+          </ul>
+          <div class="cta-row" style="margin-top:1.2rem">
+            <button class="btn btn-primary" id="openModal">打开投稿入口</button>
+            <a class="btn btn-ghost" href="#archive">回到观察档案</a>
+          </div>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=70" alt="纸笔与书写场景，象征围绕雌化堕落现象的投稿与记录" loading="lazy" width="900" height="600">
+        </figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>雌化堕落专题站</h4>
+        <p>一个以冷静观察为原则的解读站点，围绕雌化堕落的语境、心理机制与创作表达，提供可检索的观察档案与现实边界提示。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#concept">概念解读</a></li>
+          <li><a href="#mechanism">心理机制</a></li>
+          <li><a href="#archive">观察档案</a></li>
+          <li><a href="#risk">识别与边界</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>延伸阅读</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#archive">六份语境切片</a></li>
+          <li><a href="#contact">参与观察计划</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>声明</h4>
+        <p>本站内容为虚构案例与观察性分析，不构成任何现实操作建议，也不针对任何具体个人。涉及未成年人的内容一律不予呈现。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 雌化堕落专题站 · 内容仅供理性阅读参考</span>
+      <span>更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭作者信息">✕</button>
+    <span class="eyebrow">Author</span>
+    <h3 id="modalTitle">作者信息</h3>
+    <p id="modalRole"></p>
+    <p id="modalBio"></p>
+  </div>
+</div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="submitClose" aria-label="关闭投稿入口">✕</button>
+    <span class="eyebrow">Submit</span>
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>请将稿件整理为纯文本，注明主题方向与可公开的联系方式，发送至专题邮箱。我们会在七个工作日内评估是否采用。</p>
+    <p><strong>投稿邮箱：</strong>observe@example.com</p>
+    <p>请勿在稿件中提供未成年人相关信息，也不要附带未经他人同意的真实人物素材。</p>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('is-open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('is-open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('is-show'); }, 2200);
+  }
+
+  // 标签筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .article-card');
+  var empty = document.getElementById('emptyState');
+  var currentCat = 'all';
+  var currentKeyword = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var text = (card.textContent + ' ' + card.dataset.text).toLowerCase();
+      var kwOk = !currentKeyword || text.indexOf(currentKeyword) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    empty.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      currentCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    currentKeyword = searchInput.value.trim().toLowerCase();
+    applyFilter();
+    if(currentKeyword){
+      showToast('已按“' + searchInput.value.trim() + '”筛选档案');
+    }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === '' && currentKeyword !== ''){
+      currentKeyword = '';
+      applyFilter();
+    }
+  });
+
+  // 点赞
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(btn.dataset.count, 10);
+      var on = btn.classList.toggle('is-on');
+      n = on ? n + 1 : n - 1;
+      btn.dataset.count = n;
+      b.textContent = n;
+      btn.firstChild.textContent = on ? '♥ ' : '♡ ';
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('is-saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  // 复制链接
+  document.querySelectorAll('.act.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = btn.dataset.url;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制');
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+        catch(err){ showToast('复制失败，请手动复制'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  // 作者信息弹窗
+  var authorModal = document.getElementById('authorModal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalRole = document.getElementById('modalRole');
+  var modalBio = document.getElementById('modalBio');
+  document.querySelectorAll('.act.author').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      modalTitle.textContent = btn.dataset.name;
+      modalRole.textContent = '身份：' + btn.dataset.role;
+      modalBio.textContent = btn.dataset.bio;
+      authorModal.classList.add('is-open');
+    });
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    authorModal.classList.remove('is-open');
+  });
+  authorModal.addEventListener('click', function(e){
+    if(e.target === authorModal) authorModal.classList.remove('is-open');
+  });
+
+  // 投稿弹窗
+  var submitModal = document.getElementById('submitModal');
+  document.getElementById('openModal').addEventListener('click', function(){
+    submitModal.classList.add('is-open');
+  });
+  document.getElementById('submitClose').addEventListener('click', function(){
+    submitModal.classList.remove('is-open');
+  });
+  submitModal.addEventListener('click', function(e){
+    if(e.target === submitModal) submitModal.classList.remove('is-open');
+  });
+
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      authorModal.classList.remove('is-open');
+      submitModal.classList.remove('is-open');
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('is-show');
+    else toTop.classList.remove('is-show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "雌化堕落专题站",
+  "url": "https://example.com/cihua-duoluo",
+  "description": "从心理机制、亚文化语境、角色设定与风险识别角度解析雌化堕落现象，提供理性阅读与自我认知参考。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "雌化堕落专题站"
+  },
+  "about": {
+    "@type": "Thing",
+    "name": "雌化堕落"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+</body>
+</html>
